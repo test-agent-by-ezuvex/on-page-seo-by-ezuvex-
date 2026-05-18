@@ -1,0 +1,17 @@
+{
+  "name": "pure-onpage-seo-checker-bulk-vercel",
+  "version": "4.0.0",
+  "private": true,
+  "description": "Zero-dependency GitHub to Vercel pure bulk on-page SEO checker. No API keys, no backlink/off-page metrics.",
+  "type": "module",
+  "scripts": {
+    "check": "node --check api/check.js && node --check api/health.js && node --check lib/seo-checker.js && node --check scripts/purity-check.js && node --check scripts/smoke-test.js",
+    "purity": "node scripts/purity-check.js",
+    "smoke": "node scripts/smoke-test.js",
+    "test": "npm run check && npm run purity && npm run smoke",
+    "build": "npm run check && npm run purity"
+  },
+  "dependencies": {},
+  "devDependencies": {},
+  "license": "MIT"
+}
